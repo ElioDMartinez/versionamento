@@ -12,8 +12,8 @@ const rl = readline.createInterface({
   output: process.stdout
 });
 
-const numeroSecreto = Math.floor(Math.random() * 200) + 1;
-console.log("Tente adivinhar o número secreto entre 1 e 200!");
+const numeroSecreto = Math.floor(Math.random() * 100) + 1;
+console.log("Tente adivinhar o número secreto entre 1 e 100!");
 
 function perguntar() {
   rl.question(" Digite um número: ", (resposta) => {
